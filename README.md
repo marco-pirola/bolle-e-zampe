@@ -1,7 +1,5 @@
 # Bolle & Zampe
 
-![Screenshot](screenshot.png)
-
 Practice project: website for a fictional dog grooming salon in Bergamo, Italy.
 The business does not exist — this is a portfolio demo.
 
