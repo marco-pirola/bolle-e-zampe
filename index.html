@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bolle & Zampe, Bergamo: self-service 6:00-24:00 da 8€ e toelettatura completa su appuntamento da 25€. Sito dimostrativo."
+    />
+    <title>Bolle & Zampe · Toelettatura e self-service a Bergamo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Outfit:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="#inizio">
+          <span class="logo-mark" aria-hidden="true">B&amp;Z</span>
+          <span class="logo-text">
+            <strong>Bolle &amp; Zampe</strong>
+            <span>Bergamo · dal 2017</span>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principale"
+          aria-label="Apri il menu"
+        >
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+
+        <nav id="menu-principale" class="main-nav" aria-label="Principale">
+          <ul>
+            <li><a href="#confronto">I due servizi</a></li>
+            <li><a href="#prezzi">Prezzi</a></li>
+            <li><a href="#tessera">Tessera</a></li>
+            <li><a href="#chi-sono">Chi sono</a></li>
+            <li><a href="#recensioni">Recensioni</a></li>
+            <li><a href="#contatti">Contatti</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenuto">
+      <section class="hero" id="inizio">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Toelettatura · via Corridoni, Bergamo</p>
+            <h1>Due servizi, orari diversi. Ti dico subito quale ti serve.</h1>
+            <p class="lead">
+              Qui puoi lavare il cane da solo nelle vasche d’acciaio, oppure
+              lasciare tutto a me. Non è la stessa cosa: cambiano orari, prezzo
+              e come si paga. Scegli prima di arrivare, così non perdi tempo.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#confronto">Quale fa per me?</a>
+              <a class="btn btn-ghost" href="#contatti">Prenota la toelettatura</a>
+            </div>
+          </div>
+
+          <aside class="hero-facts" aria-label="Dati rapidi">
+            <article>
+              <p class="fact-label">Self-service</p>
+              <p class="fact-value">6:00–24:00</p>
+              <p class="fact-note">Tutti i giorni, senza appuntamento</p>
+            </article>
+            <article>
+              <p class="fact-label">Toelettatura</p>
+              <p class="fact-value">9:00–19:00</p>
+              <p class="fact-note">Lun–Sab, solo su appuntamento</p>
+            </article>
+            <article>
+              <p class="fact-label">Taglie</p>
+              <p class="fact-value">Tutte</p>
+              <p class="fact-note">Dal Chihuahua al pastore, un cane alla volta</p>
+            </article>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section confronto" id="confronto">
+        <div class="section-head">
+          <p class="eyebrow">La domanda vera</p>
+          <h2>Self-service o toelettatura?</h2>
+          <p>
+            Non è 'più o meno lo stesso lavaggio'. In un caso lo fai tu, quando vuoi. 
+            Nell'altro lo faccio io, per filo e per segno. Confronta e basta.
+          </p>
+        </div>
+
+        <div class="compare-grid">
+          <article class="compare-card compare-self">
+            <p class="compare-kicker">Fai da te</p>
+            <h3>Self-service</h3>
+            <p class="compare-price">Da 8€ a lavaggio</p>
+            <dl>
+              <div>
+                <dt>Orari</dt>
+                <dd>Tutti i giorni, 6:00–24:00. Entri, lavi, esci. Niente prenotazione.</dd>
+              </div>
+              <div>
+                <dt>Come si paga</dt>
+                <dd>
+                  Solo con tessera ricaricabile, in contanti al bancone. Non
+                  accetto carte sul self-service.
+                </dd>
+              </div>
+              <div>
+                <dt>Cosa c’è</dt>
+                <dd>
+                  Vasche in acciaio, acqua calda, shampoo, turbine per
+                  asciugare. Tu porti il cane, io ti lascio lo spazio.
+                </dd>
+              </div>
+              <div>
+                <dt>Fa per te se</dt>
+                <dd>
+                  Il cane è già abituato al lavaggio, hai fretta, o vuoi
+                  passare dopo cena. Non serve un taglio.
+                </dd>
+              </div>
+            </dl>
+            <a class="btn btn-on-dark" href="#tessera">Come funziona la tessera</a>
+          </article>
+
+          <article class="compare-card compare-full">
+            <p class="compare-kicker">Lo faccio io</p>
+            <h3>Toelettatura completa</h3>
+            <p class="compare-price">Da 25€, secondo la taglia</p>
+            <dl>
+              <div>
+                <dt>Orari</dt>
+                <dd>Lunedì–sabato, 9:00–19:00. Solo su appuntamento. Domenica chiuso.</dd>
+              </div>
+              <div>
+                <dt>Come si paga</dt>
+                <dd>Contanti o carta, a fine lavoro. Il prezzo te lo dico prima, non alla cassa.</dd>
+              </div>
+              <div>
+                <dt>Cosa c’è</dt>
+                <dd>
+                  Lavaggio, asciugatura, taglio, unghie e orecchie. Un cane
+                  alla volta, niente gabbie d’attesa.
+                </dd>
+              </div>
+              <div>
+                <dt>Fa per te se</dt>
+                <dd>
+                  Serve un taglio, il pelo è infeltrito, o non hai tempo (e
+                  voglia) di fare tutto tu.
+                </dd>
+              </div>
+            </dl>
+            <a class="btn btn-primary" href="#contatti">Chiedi un appuntamento</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section prezzi" id="prezzi">
+        <div class="section-head">
+          <p class="eyebrow">Quello che paghi</p>
+          <h2>Prezzi chiari, prima di iniziare</h2>
+          <p>
+            Il self-service è fisso. La toelettatura cambia con la taglia
+            perché cambia il tempo. Se il cane è infeltrito o ha un taglio
+            complicato, te lo dico al telefono: non lo scopro “a lavoro
+            finito”.
+          </p>
+        </div>
+        <div id="prezzi-lista" class="price-grid"></div>
+      </section>
+
+      <section class="section tessera" id="tessera">
+        <div class="section-head">
+          <p class="eyebrow">Solo per il self-service</p>
+          <h2>Come funziona la tessera</h2>
+          <p>
+            Non è un abbonamento. È una tessera che ricarichi in contanti e
+            usi quando vuoi, anche alle 23. Quattro passaggi, in quest’ordine.
+          </p>
+        </div>
+
+        <ol class="steps">
+          <li>
+            <span class="step-num" aria-hidden="true">1</span>
+            <div>
+              <h3>Passi al bancone</h3>
+              <p>
+                La prima volta ti faccio la tessera. Servono nome, telefono e
+                un documento. Ci vogliono due minuti, non un contratto.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">2</span>
+            <div>
+              <h3>Ricarichi in contanti</h3>
+              <p>
+                Metti quello che vuoi: anche solo 8€ per un lavaggio. Il resto
+                resta sul credito. Niente ricarica con carta, per ora.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">3</span>
+            <div>
+              <h3>Prendi una vasca libera</h3>
+              <p>
+                Non prenoti. Se sono tutte occupate aspetti il turno, di solito
+                pochi minuti. Shampoo e asciugamani sono già in sala.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">4</span>
+            <div>
+              <h3>Scali 8€ e via</h3>
+              <p>
+                Alla fine passi la tessera: esce un lavaggio. Se hai credito
+                avanzato lo usi la volta dopo, anche a distanza di mesi.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section about" id="chi-sono">
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="eyebrow">Chi c’è dietro il bancone</p>
+            <h2>Mi chiamo Elena. Apro io, chiudo io.</h2>
+            <p>
+              Bolle &amp; Zampe l’ho aperta nel 2017, in via Corridoni, perché
+              volevo un posto dove il cane non aspetta in gabbia e il padrone
+              sa già quanto spende. Lavoro un cane alla volta. Se sei in lista,
+              aspetti in sala con lui, non “dietro”.
+            </p>
+            <p>
+              Il self-service l’ho messo perché tanti di voi sanno già lavare
+              il cane e vi serve solo una vasca decente, a un’ora comoda. La
+              toelettatura la faccio io: se quel giorno ho già tre cani medi,
+              il quarto non lo infilo “perché entra”.
+            </p>
+            <ul class="about-points">
+              <li>Un cane per volta, niente gabbie d’attesa</li>
+              <li>Prezzo detto prima, non alla fine</li>
+              <li>Stesso indirizzo dal 2017</li>
+            </ul>
+          </div>
+          <figure class="about-panel">
+            <p class="about-year">2017</p>
+            <p class="about-caption">
+              Anno di apertura. Da allora: vasche d’acciaio, orari lunghi sul
+              self-service, appuntamenti veri sulla toelettatura.
+            </p>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section recensioni" id="recensioni">
+        <div class="section-head">
+          <p class="eyebrow">Chi è già passato</p>
+          <h2>Tre padroni di Bergamo, senza filtri da brochure</h2>
+        </div>
+        <div class="review-grid">
+          <blockquote>
+            <p>
+              Arrivo alle 7:15, vasca libera, 20 minuti e il setter è pulito.
+              La tessera la ricarico ogni tanto con 40€ e non ci penso più.
+              Se cercate un taglio, prenotate Elena: il self-service è un’altra
+              cosa.
+            </p>
+            <footer>Enrico · Redona</footer>
+          </blockquote>
+          <blockquote>
+            <p>
+              La mia barboncina esce sempre come me l’ha descritta al telefono.
+              Una volta ho chiesto “un po’ più corta” e me l’ha fatta vedere
+              a metà lavoro, prima di chiudere. Non è scontata, questa cosa.
+            </p>
+            <footer>Giulia · Città Alta</footer>
+          </blockquote>
+          <blockquote>
+            <p>
+              Il pastore tedesco pesa 38 kg. Al telefono mi ha detto il prezzo
+              e i tempi, senza “vediamo”. In sala siamo rimasti noi due: niente
+              gabbia, niente altri cani che abbaiano addosso.
+            </p>
+            <footer>Paola · Loreto</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section contatti" id="contatti">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="eyebrow">Dove sono</p>
+            <h2>Via Corridoni 18, Bergamo</h2>
+            <p>
+              Tra stazione e centro. C’è un parcheggio a disco in strada: se
+              vieni per il self-service la sera, di solito trovi posto.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span>Telefono</span>
+                <a href="tel:+390351234567">035 123 4567</a>
+              </li>
+              <li>
+                <span>Self-service</span>
+                6:00–24:00, tutti i giorni
+              </li>
+              <li>
+                <span>Toelettatura</span>
+                Lun–Sab 9:00–19:00, su appuntamento
+              </li>
+            </ul>
+            <p class="contact-note">
+              Per la toelettatura scrivi o chiama: non prendo gente “al volo”
+              se ho già un cane sul tavolo. Per il self-service non serve
+              avvisarmi.
+            </p>
+          </div>
+
+          <form class="booking-form" id="form-appuntamento" novalidate>
+            <h3>Richiesta appuntamento</h3>
+            <p class="form-intro">
+              Compila qui solo se ti serve la toelettatura completa. Ti
+              richiamo io per confermare giorno e ora.
+            </p>
+
+            <label for="nome">Il tuo nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required />
+
+            <label for="cane">Nome e taglia del cane</label>
+            <input
+              id="cane"
+              name="cane"
+              type="text"
+              placeholder="Es. Luna, media (18 kg)"
+              required
+            />
+
+            <label for="telefono">Telefono</label>
+            <input
+              id="telefono"
+              name="telefono"
+              type="tel"
+              autocomplete="tel"
+              required
+            />
+
+            <label for="servizio">Servizio</label>
+            <select id="servizio" name="servizio" required>
+              <option value="">Scegli…</option>
+              <option value="toelettatura">Toelettatura completa</option>
+              <option value="info-self">Solo info sul self-service</option>
+              <option value="altro">Altro</option>
+            </select>
+
+            <label for="note">Note (facoltative)</label>
+            <textarea
+              id="note"
+              name="note"
+              rows="4"
+              placeholder="Pelo infeltrito, paura dell’asciugatore, orari in cui non puoi…"
+            ></textarea>
+
+            <p class="form-message" id="form-messaggio" role="status" hidden></p>
+
+            <button class="btn btn-primary" type="submit">Invia la richiesta</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        <strong>Bolle &amp; Zampe</strong> · via Corridoni 18, Bergamo ·
+        035 123 4567
+      </p>
+      <p class="footer-demo">Sito dimostrativo · attività fittizia</p>
+      <p class="footer-copy">
+        Testi, prezzi e recensioni sono inventati per un portfolio. Non è un
+        negozio vero e non accetta prenotazioni reali.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
